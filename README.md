@@ -1,4 +1,4 @@
-# CNN-Sequence
+# CNN-DNA-Sequence
 
 PyTorch 1D Convolutional Neural Network (`DSC_by_CNN`) for binary phenotypic trait classification directly from raw DNA sequences (`A`, `T`, `C`, `G`).
 
